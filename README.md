@@ -53,7 +53,7 @@ Botanical Machinery Reborn is a revival port of MelanX's Botania addon **Botanic
 | 魔力存储盒 / Mana Battery | 16,000,000 mana 的池子，带物品充放接口，可被火花与魔力发散器直接读写 | 5,000 mana/t 充放 | 持续 | ✅ |
 | 创造魔力存储盒 / Creative Mana Battery | 无限魔力源 / 汇，支持魔力手镜等便携设备 | 固定 5,000,000，5,000,000/t | 持续 | ✅（共用存储盒界面） |
 
-> 合成表现状：机械白雏菊已有工作台配方（浮空消音柑 + 源质钢块 ×2 + 高级光环之戒，与上游 1.15.2 一致），两种魔力绿宝石走魔力灌注；其余机器的工作台配方仍在补，当前可在创造模式物品栏直接取得。
+> 合成表：八台机器全部有工作台配方，与上游 1.15.2 的配方一一对应（元素锭四角 + 高级光环之戒居中 + 核心方块压底），差异只在 1.12.2 的物品引用方式。两种魔力绿宝石走魔力灌注，另外还能当作植物魔法「魔力石板」与「符文祭坛」的合成材料。创造魔力存储盒与上游一致，没有配方。
 
 ### 槽位与自动化接口 / Slots & Automation
 
@@ -121,7 +121,6 @@ bash build.sh
 - 必须使用 JDK 8；`build.sh` 会自行定位本机 JDK 与 Gradle 4.10.3（JDK 8 is required; the script locates the local JDK and Gradle 4.10.3）
 - 构建走 `--offline` 与本地 Gradle 缓存（ForgeGradle 3 的离线约束），依赖需事先落在 `libs/`（Builds run `--offline` against a local Gradle cache）
 - `bash build.sh compileJava` 只编译、反馈更快；`RESET=1 bash build.sh` 用于 Gradle daemon 卡死时
-- `python tools/validate_assets.py` 会校验 blockstate / 模型 / 贴图 / lang 的引用是否全部可解析
 
 ---
 
@@ -144,7 +143,7 @@ bash build.sh
 - 上游基线为 1.15.2 分支，`Copyright (c) 2020 MelanX`；上游仓库 / Original repo: [ChaoticTrials/BotanicalMachinery](https://github.com/ChaoticTrials/BotanicalMachinery)（1.15.2 分支）
 - 贴图、方块模型与 GUI 资源来自上游 1.15.2（MIT），已按 1.12.2 的目录规范与模型格式重制（Textures, models and GUI assets come from the upstream 1.15.2 branch under MIT, re-authored for the 1.12.2 asset layout）
 - 运行时依赖 **Botania**（作者 Vazkii），本模组不重新分发 Botania 本体；因引用了 Botania 的部分非 API 类，按 Botania 许可证的 Copyleft 条款，本项目保持开源且不收费（Botania itself is not redistributed; because a few non-API Botania classes are referenced, this project stays open source and free, per Botania's copyleft clause）
-- 署名与逐条合规说明见 `NOTICE.md`，移植过程记录见 `docs/PORTING.md`
+- 署名与逐条合规说明见 `NOTICE.md`
 
 ---
 
