@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "botanicalmachinery:mana_battery_creative"
+    },
+    "facing=south": {
+      "model": "botanicalmachinery:mana_battery_creative",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "botanicalmachinery:mana_battery_creative",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "botanicalmachinery:mana_battery_creative",
+      "y": 90
+    }
+  }
+}

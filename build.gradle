@@ -1,0 +1,85 @@
+// Botanical Machinery: Reborn — Botania addon ported to 1.12.2
+// Toolchain mirrors ForbiddenMagicReborn: JDK 8 + Gradle 4.10.3 + ForgeGradle 3,
+// built offline against the local ForgeGradle cache.
+
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.0.197'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+
+version = mod_version
+group = mod_group
+archivesBaseName = mod_name
+
+sourceCompatibility = targetCompatibility = '1.8'
+compileJava {
+    sourceCompatibility = targetCompatibility = '1.8'
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-proc:none'
+}
+
+minecraft {
+    mappings channel: 'stable', version: '39-1.12'
+}
+
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+
+    // Botania 1.12.2, compile-time only. Provides the mana API, TileMod,
+    // ModRecipeTypes, the particle classes and the JEI categories the port
+    // references. Never bundled: the player's jar provides it at runtime.
+    compileOnly fg.deobf(files('libs/Botania-1.12.2-r1.10-364.4.jar'))
+
+    // JEI 4.24 (the version shipped in the test client), also compile-time only.
+    // Only the @JEIPlugin class touches it, and JEI discovers that class itself,
+    // so the mod keeps working when JEI is absent.
+    compileOnly fg.deobf(files('libs/jei_1.12.2-4.24.0.1043.jar'))
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version, 'mcversion': '1.12.2'
+    }
+
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
+
+jar {
+    // The MIT License must travel with every copy of the software — including
+    // the jar — so both the license and the attribution notice go into META-INF.
+    from('LICENSE') {
+        into 'META-INF'
+        rename { 'LICENSE-BotanicalMachinery.txt' }
+    }
+    from('NOTICE.md') {
+        into 'META-INF'
+    }
+
+    manifest {
+        attributes([
+                "Specification-Title"     : mod_name,
+                "Specification-Vendor"    : "Reborn",
+                "Specification-Version"   : "1",
+                "Implementation-Title"    : project.name,
+                "Implementation-Version"  : "${version}",
+                "Implementation-Vendor"   : "Reborn",
+                "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+}

@@ -1,0 +1,17 @@
+# Botanical Machinery: Reborn — 1.12.2 uses .lang, not .json (that is a 1.13+ format)
+itemGroup.botanicalmachinery=Botanical Machinery: Reborn
+itemgroup.botanicalmachinery=Botanical Machinery: Reborn
+item.botanicalmachinery.mana_emerald.name=Mana Emerald
+tile.botanicalmachinery.mana_emerald_block.name=Mana Emerald Block
+tile.botanicalmachinery.alfheim_market.name=Alfheim Market
+tile.botanicalmachinery.industrial_agglomeration_factory.name=Industrial Agglomeration Factory
+tile.botanicalmachinery.mana_battery.name=Mana Battery
+tile.botanicalmachinery.mana_battery_creative.name=Creative Mana Battery
+tile.botanicalmachinery.mechanical_apothecary.name=Mechanical Apothecary
+tile.botanicalmachinery.mechanical_brewery.name=Mechanical Brewery
+tile.botanicalmachinery.mechanical_daisy.name=Mechanical Daisy
+tile.botanicalmachinery.mechanical_mana_pool.name=Mechanical Mana Pool
+tile.botanicalmachinery.mechanical_runic_altar.name=Mechanical Runic Altar
+message.botanicalmachinery.in_use=Another player is using %s. Close the GUI before breaking it.
+gui.botanicalmachinery.output_blocked=Output full - the finished item is held inside and will be delivered once a slot frees up
+gui.botanicalmachinery.seed_slot=Seed slot - every flower costs one seed

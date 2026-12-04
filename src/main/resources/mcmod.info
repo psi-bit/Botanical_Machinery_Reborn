@@ -1,0 +1,26 @@
+[
+  {
+    "modid": "botanicalmachinery",
+    "name": "Botanical Machinery: Reborn",
+    "description": "A Botania addon that makes automation easier. 1.12.2 port of Botanical Machinery, based on the 1.15.2 branch.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/psi-bit/Botanical_Machinery_Reborn",
+    "updateUrl": "",
+    "authorList": [
+      "MelanX (original mod)",
+      "Reborn port"
+    ],
+    "credits": "Original mod by MelanX, maintained by Chaotic Trials. Ported to 1.12.2. Textures and models from the upstream 1.15.2 branch (MIT). Uses the Botania API by Vazkii.",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "useDependencyInformation": true,
+    "requiredMods": [
+      "botania"
+    ],
+    "dependencies": [
+      "botania"
+    ]
+  }
+]

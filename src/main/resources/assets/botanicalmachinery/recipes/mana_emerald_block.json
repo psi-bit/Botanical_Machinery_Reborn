@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "botanicalmachinery:mana_emerald"
+    }
+  },
+  "result": {
+    "item": "botanicalmachinery:mana_emerald_block"
+  }
+}

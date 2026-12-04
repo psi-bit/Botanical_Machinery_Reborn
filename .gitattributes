@@ -1,0 +1,14 @@
+# Normalise line endings in the repository, not in the working tree.
+* text=auto
+
+# Shell scripts must stay LF or they break when run with bash on Windows.
+*.sh text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jar binary
+*.ogg binary

@@ -1,0 +1,37 @@
+# --- build output ---
+build/
+build_mod/
+out/
+*.jar
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# --- third-party, not redistributed -------------------------------------
+# Botania and JEI are compile-time only. Drop your own copies here:
+#   libs/Botania-1.12.2-r1.10-364.4.jar
+#   libs/jei_1.12.2-4.24.0.1043.jar
+libs/*.jar
+!libs/README.md
+
+# Upstream 1.15.2 source snapshot, kept locally for cross-checking only.
+ref/
+
+# build environment pinned to this machine
+build-tools/

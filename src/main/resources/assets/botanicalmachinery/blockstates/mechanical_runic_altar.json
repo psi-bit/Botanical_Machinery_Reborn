@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "botanicalmachinery:mechanical_runic_altar"
+    },
+    "facing=south": {
+      "model": "botanicalmachinery:mechanical_runic_altar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "botanicalmachinery:mechanical_runic_altar",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "botanicalmachinery:mechanical_runic_altar",
+      "y": 90
+    }
+  }
+}

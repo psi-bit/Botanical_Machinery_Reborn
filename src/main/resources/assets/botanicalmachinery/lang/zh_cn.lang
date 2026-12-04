@@ -1,0 +1,17 @@
+# Botanical Machinery: Reborn — 1.12.2 uses .lang, not .json (that is a 1.13+ format)
+itemGroup.botanicalmachinery=植物机械:重生
+itemgroup.botanicalmachinery=植物机械:重生
+item.botanicalmachinery.mana_emerald.name=魔力绿宝石
+tile.botanicalmachinery.mana_emerald_block.name=魔力绿宝石块
+tile.botanicalmachinery.alfheim_market.name=微型精灵门
+tile.botanicalmachinery.industrial_agglomeration_factory.name=工业凝聚板
+tile.botanicalmachinery.mana_battery.name=魔力存储盒
+tile.botanicalmachinery.mana_battery_creative.name=创造魔力存储盒
+tile.botanicalmachinery.mechanical_apothecary.name=机械花药台
+tile.botanicalmachinery.mechanical_brewery.name=机械植物酿造台
+tile.botanicalmachinery.mechanical_daisy.name=机械白雏菊
+tile.botanicalmachinery.mechanical_mana_pool.name=机械魔力池
+tile.botanicalmachinery.mechanical_runic_altar.name=机械符文祭坛
+message.botanicalmachinery.in_use=其他玩家正在使用%s无法破坏，请先关闭GUI页面再破坏此方块
+gui.botanicalmachinery.output_blocked=输出已满：成品已保存在机器内，腾出空位后自动输出
+gui.botanicalmachinery.seed_slot=种子槽：每个花需要 1 个种子（原版种子即可）

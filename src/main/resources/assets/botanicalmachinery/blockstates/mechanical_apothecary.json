@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "botanicalmachinery:mechanical_apothecary"
+    },
+    "facing=south": {
+      "model": "botanicalmachinery:mechanical_apothecary",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "botanicalmachinery:mechanical_apothecary",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "botanicalmachinery:mechanical_apothecary",
+      "y": 90
+    }
+  }
+}

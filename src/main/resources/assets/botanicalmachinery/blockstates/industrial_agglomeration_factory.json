@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "botanicalmachinery:industrial_agglomeration_factory"
+    },
+    "facing=south": {
+      "model": "botanicalmachinery:industrial_agglomeration_factory",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "botanicalmachinery:industrial_agglomeration_factory",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "botanicalmachinery:industrial_agglomeration_factory",
+      "y": 90
+    }
+  }
+}
